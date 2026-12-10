@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The National Science Foundation (NSF) is an independent federal agency that supports fundamental research and education in all the non-medical fields of science and engineering. NSF provides grants and funding to researchers and institutions to drive innovation, discovery, and progress.
+The National Science Foundation (NSF) is an independent federal agency that supports fundamental research and education across a broad spectrum of non‑medical scientific and engineering disciplines. It funds groundbreaking research, advances knowledge, and fosters innovation through competitive grants, fellowships, and collaborative programs. NSF’s mission includes promoting STEM education, supporting infrastructure, and enabling discoveries that benefit society and the global scientific community.
 
-**Areas:** Federal Government · Research · Science
+**Areas:** Federal Government · Research · Science · Education · Grants · Innovation
 
 ## National Science Foundation on APIs.io
 
@@ -94,6 +94,12 @@ Postman and Open Collection request collections.
 - [National Science Foundation Awards API](https://apis.io/collections/national-science-foundation/open-national-science-foundation/)
 - [National Science Foundation Awards API](https://apis.io/collections/national-science-foundation/open-national-science-foundation-awards-api/)
 - [National Science Foundation Awards Awards.{format} API](https://apis.io/collections/national-science-foundation/open-national-science-foundation-awards-format-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [National Science Foundation API Rules](https://apis.io/rules/national-science-foundation/national-science-foundation-rules/)
 
 #### Security (1)
 
@@ -124,23 +130,27 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.nsf.gov/)
+- [Documentation](https://www.nsf.gov/digital/developer)
+- [Getting started](https://www.nsf.gov/funding/getting-started)
+- [Support](https://www.nsf.gov/about/meetings/help)
 - [Blog](https://www.nsf.gov/rss/rss_www_news.xml)
+- [Privacy policy](https://www.nsf.gov/policies/privacy)
 - [GitHub](https://github.com/nsf-open)
 
 ## API Evangelist rating
 
-**Kin Score 23.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 25.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 41.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 45.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 19.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,8 +173,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Government & Public Sector
+**Regulatory alignment 0.0** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/national-science-foundation/](https://apis.io/providers/national-science-foundation/).
 
