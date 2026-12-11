@@ -95,6 +95,12 @@ Postman and Open Collection request collections.
 - [National Science Foundation Awards API](https://apis.io/collections/national-science-foundation/open-national-science-foundation-awards-api/)
 - [National Science Foundation Awards Awards.{format} API](https://apis.io/collections/national-science-foundation/open-national-science-foundation-awards-format-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [National Science Foundation Awards Api Overlay](https://apis.io/overlays/national-science-foundation/national-science-foundation-awards-api-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
